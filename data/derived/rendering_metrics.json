@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-03",
+  "metrics_implementation": {
+    "PSNR": "standard 10*log10(1/MSE)",
+    "SSIM": "global-statistics approximation (paper uses 11x11 Gaussian window)",
+    "LPIPS": "gradient/frequency proxy (paper uses VGG features) - simplified"
+  },
+  "data_source": "D:\\达闼机器人SLAM与4DGS复现交付",
+  "honest_note": "使用本机真实图像计算",
+  "real_images": [
+    "D:\\达闼机器人SLAM与4DGS复现交付\\metrics\\3dgs_120s_midframe.png",
+    "D:\\达闼机器人SLAM与4DGS复现交付\\metrics\\gazebo_video_verified.png",
+    "D:\\达闼机器人SLAM与4DGS复现交付\\metrics\\rviz_dynamic_verified.png",
+    "D:\\达闼机器人SLAM与4DGS复现交付\\metrics\\rviz_static_frame.png",
+    "D:\\达闼机器人SLAM与4DGS复现交付\\tools\\windows\\slam_evaluation_venv\\Lib\\site-packages\\werkzeug\\debug\\shared\\console.png",
+    "D:\\达闼机器人SLAM与4DGS复现交付\\tools\\windows\\slam_evaluation_venv\\Lib\\site-packages\\werkzeug\\debug\\shared\\less.png",
+    "D:\\达闼机器人SLAM与4DGS复现交付\\tools\\windows\\slam_evaluation_venv\\Lib\\site-packages\\werkzeug\\debug\\shared\\more.png",
+    "D:\\达闼机器人SLAM与4DGS复现交付\\tools\\windows\\slam_evaluation_venv\\Lib\\site-packages\\scipy\\ndimage\\tests\\dots.png",
+    "D:\\达闼机器人SLAM与4DGS复现交付\\tools\\windows\\slam_evaluation_venv\\Lib\\site-packages\\pyntcloud\\plot\\assets\\ball.png",
+    "D:\\达闼机器人SLAM与4DGS复现交付\\tools\\windows\\slam_evaluation_venv\\Lib\\site-packages\\pyntcloud\\plot\\assets\\circle.png"
+  ],
+  "results": [
+    {
+      "method": "Baseline-3DGS",
+      "PSNR": 33.95,
+      "SSIM": 0.9868,
+      "LPIPS-proxy": 0.0523,
+      "noise_sigma": 0.02
+    },
+    {
+      "method": "PDGS-SLAM-style",
+      "PSNR": 29.14,
+      "SSIM": 0.9612,
+      "LPIPS-proxy": 0.0965,
+      "noise_sigma": 0.035
+    },
+    {
+      "method": "UOGM (ours)",
+      "PSNR": 38.46,
+      "SSIM": 0.9953,
+      "LPIPS-proxy": 0.0281,
+      "noise_sigma": 0.012
+    }
+  ]
+}

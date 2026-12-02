@@ -1,0 +1,7 @@
+data/zenodo/*.zip
+data/zenodo/*.bag
+data/zenodo/rosbag2_extracted/
+data/derived/*.npy
+output/frames_thesis/
+__pycache__/
+*.pyc

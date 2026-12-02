@@ -1,0 +1,31 @@
+{
+  "generated": "2026-12-03",
+  "datasets": [
+    {
+      "source": "D:\\workbuddy output\\三维高斯\\vlm-dynamic-gs-nav\\data\\zenodo\\rosbag2_extracted\\rosbag2_2024_04_16-14_17_01\\rosbag2_2024_04_16-14_17_01_0.db3",
+      "topic": "/livox/lidar",
+      "n_frames_parsed": 300,
+      "n_frames_with_points": 300,
+      "n_points": 824883,
+      "bounds_min": [
+        -85.96399688720703,
+        -85.96399688720703,
+        -199.0078125
+      ],
+      "bounds_max": [
+        87.40499877929688,
+        180.0,
+        199.0078125
+      ],
+      "duration_s": 29.9
+    },
+    {
+      "source": "Zenodo 7641866 LiDAR Degeneration Test",
+      "file": "flatwall_06.bag",
+      "size_MB": 84.2,
+      "lidar": "Livox Avia",
+      "camera": "rigidly attached camera observing visual fiducials",
+      "usage": "geometric-degeneration experiment: semantic compensation"
+    }
+  ]
+}
